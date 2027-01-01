@@ -29,6 +29,7 @@ func TestMain(m *testing.M) {
 		{"lipgloss-basic-between", testStyle.Render("testing") + "a" + testStyle.Render("testing"), testStyle.Render("testing") + "a" + testStyle.Render("testing"), nil},
 		{"id-empty", Mark("testing1", ""), "", nil},
 		{"id-single-start", "a" + Mark("testing2", "a"), "aa", []string{"testing2"}},
+		{"id-after-soh", "a\x01" + Mark("after-soh", "b"), "a\x01b", nil},
 		{"id-single-end", Mark("testing3", "a") + "a", "aa", []string{"testing3"}},
 		{"id-single-start-end", "a" + Mark("testing4", "b") + "a", "aba", []string{"testing4"}},
 		{"id-single-between", Mark("testing5", "b") + "a" + Mark("testing6", "b"), "bab", []string{"testing5", "testing6"}},
