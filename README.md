@@ -9,6 +9,9 @@
 <!-- do not edit anything in this "template" block, its auto-generated -->
 
 <p align="center">
+  <a href="https://github.com/lrstanley/bubblezone/releases">
+    <img title="Release Downloads" src="https://img.shields.io/github/downloads/lrstanley/bubblezone/total?style=flat-square">
+  </a>
   <a href="https://github.com/lrstanley/bubblezone/tags">
     <img title="Latest Semver Tag" src="https://img.shields.io/github/v/tag/lrstanley/bubblezone?style=flat-square">
   </a>
@@ -40,6 +43,10 @@
   </a>
   <a href="https://github.com/lrstanley/bubblezone/pulls">
     <img title="Open Pull Requests" src="https://img.shields.io/github/issues-pr/lrstanley/bubblezone?label=prs&style=flat-square">
+  </a>
+  <a href="https://github.com/lrstanley/bubblezone/releases">
+    <img title="Latest Semver Release" src="https://img.shields.io/github/v/release/lrstanley/bubblezone?style=flat-square">
+    <img title="Latest Release Date" src="https://img.shields.io/github/release-date/lrstanley/bubblezone?label=date&style=flat-square">
   </a>
   <a href="https://github.com/lrstanley/bubblezone/discussions/new?category=q-a">
     <img title="Ask a Question" src="https://img.shields.io/badge/support-ask_a_question!-blue?style=flat-square">
